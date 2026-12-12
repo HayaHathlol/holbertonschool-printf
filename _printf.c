@@ -15,6 +15,8 @@ int handle_specifier(char spec, va_list args)
 		return (print_string(args));
 	if (spec == '%')
 		return (print_percent(args));
+	if (spec == 'd' || spec == 'i')
+		return (print_int(args));
 
 	_putchar('%');
 	_putchar(spec);
